@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ar</string>
+	<key>CFBundleDisplayName</key>
+	<string>مُدَرِّس</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>mudaris_accessible</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+
+	<!-- Arabic + RTL support -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>ar</string>
+		<string>en</string>
+	</array>
+	<key>CFBundleAllowMixedLocalizations</key>
+	<true/>
+
+	<!-- Permissions (Arabic + English fallback) -->
+	<key>NSCameraUsageDescription</key>
+	<string>يستخدم التطبيق الكاميرا لالتقاط ورقة الأسئلة ثم استخراج النص منها.</string>
+
+	<key>NSMicrophoneUsageDescription</key>
+	<string>يستخدم التطبيق المايكروفون لتسجيل إجابتك الصوتية وتحويلها إلى نص.</string>
+
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>يحتاج التطبيق إلى إذن التعرف على الكلام لتحويل صوتك إلى نص أثناء الإجابة.</string>
+
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>يحتاج التطبيق إلى الوصول إلى الصور لاستيراد ورقة أسئلة محفوظة مسبقاً.</string>
+
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>يحتاج التطبيق إلى الوصول إلى المستندات لفتح ملفات الأسئلة وحفظ الإجابات المُصدَّرة.</string>
+
+	<key>io.flutter.embedded_views_preview</key>
+	<true/>
+
+	<!-- Enable RTL leading/trailing semantics everywhere -->
+	<key>UISemanticContentAttribute</key>
+	<string>UISemanticContentAttributeForceRightToLeft</string>
+
+	<!-- Accessibility hint — supports VoiceOver announcements in ar -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>NotoNaskhArabic-Regular.ttf</string>
+		<string>NotoNaskhArabic-Bold.ttf</string>
+	</array>
+</dict>
+</plist>
